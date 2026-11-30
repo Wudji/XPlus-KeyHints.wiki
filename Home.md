@@ -1,0 +1,1 @@
+Welcome to the XPlus-KeyHints wiki! XPlus KeyHints adds a configurable keyboard tutorial to Minecraft. This wiki shows you how to create tutorial pages, display players’ current key bindings and custom shortcuts, and add translations and GIF previews.
