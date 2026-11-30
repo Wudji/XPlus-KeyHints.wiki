@@ -1,6 +1,6 @@
 ## Configuration files
 
-Start Minecraft once to create these files in the current instance. Use UTF-8 JSON. Reopen the tutorial after editing a file to load the changes.
+Start Minecraft once will create these example files in the instance. Reopen the tutorial after editing a file can let the changes take place.
 
 ```text
 config/xplus_keyhint/
@@ -11,7 +11,7 @@ config/xplus_keyhint/
 └── media/
 ```
 
-Put your own images and GIFs in `media/`. Existing configuration files are kept when the mod is updated.
+Put your own images and GIFs in `media/`.
 
 ## tutorial.json
 
@@ -53,7 +53,7 @@ If you do not know the action ID, open the mod's debug page in Mod Menu, select 
 
 ### 2. Describe an unregistered shortcut
 
-Use `keys` for shortcuts that do not appear in Minecraft's key bindings. For example, `["Ctrl", "K"]` can describe a shader shortcut. Add its action name and description. Change the keys in this file if the modpack uses a different shortcut.
+Use `keys` for shortcuts that do not appear in Minecraft's key bindings. For example, `["Ctrl", "K"]` can describe a combination key hint. Add its action name and description.
 
 The debug page also shows physical key IDs. Click an event row to copy its key ID or combination, then paste it as a string inside the `keys` array.
 
@@ -74,7 +74,7 @@ To add sprint and chat previews to an existing configuration, add the correspond
 
 ### 4. Configuration example
 
-This example creates two pages, **Movement** and **Other controls**. It uses the player's current bindings for Sprint and Open Chat, and a fixed shortcut for Toggle Shaders.
+This example creates two pages, **Movement** and **Other controls**. It uses the player's current bindings for Sprint and Open Chat, and a fixed shortcut for Toggle Shaders (just a example).
 
 #### 1. Set up the pages and hints
 
@@ -138,4 +138,4 @@ Add these entries to `config/xplus_keyhint/lang/en_us.json`. If that file alread
 }
 ```
 
-The `page.movement` entry supplies the first page title. The `shaders.name` and `shaders.description` entries supply the text on the shader hint. To translate them, create a file such as `lang/fr_fr.json` and use the same keys with French text. If the current language omits a key, the tutorial tries `en_us` from `defaultLanguage`, then the literal text in `tutorial.json` when available. A registered hint with no configured name uses the game's action name.
+The `page.movement` entry supplies the first page title. The `shaders.name` and `shaders.description` entries supply the text on the shader hint. To translate them, you can create a file such as `lang/fr_fr.json` and use the same keys with French text. If the current language omits a key, the tutorial tries `en_us` from `defaultLanguage`, then the literal text in `tutorial.json` when available. A registered hint with no configured name uses the game's action name.
