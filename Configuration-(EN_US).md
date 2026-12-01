@@ -13,6 +13,20 @@ config/xplus_keyhint/
 
 Put your own images and GIFs in `media/`.
 
+## Image and GIF Size Limits
+
+- A static image can contain up to **4,194,304 pixels** (width × height), such as `2048 × 2048`.
+- A GIF canvas is subject to the same **4,194,304-pixel** limit. A GIF can contain up to **600 frames**, and canvas width × canvas height × frame count must not exceed **24,000,000 pixels**. Every frame counts as a full canvas, even if it only updates part of the image.
+
+| GIF resolution | Maximum frames |
+|---|---:|
+| 480 × 270 | 185 |
+| 640 × 360 | 104 |
+| 1280 × 720 | 26 |
+| 1920 × 1080 | 11 |
+
+The mod limits decoded pixel counts and has no separate file size limit in MB. Previews support any aspect ratio and are scaled proportionally and centered so the full image stays visible.
+
 ## tutorial.json
 
 | Field | Type | Purpose |
